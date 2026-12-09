@@ -76,3 +76,5 @@ streamlit run app/streamlit_app.py
 * **Data & ML:** Python, Pandas, NumPy, Scikit-learn, LightGBM
 * **Explainability:** SHAP (`TreeExplainer`)
 * **Visualization & UI:** Matplotlib, Seaborn, Streamlit
+
+**Working Link :** https://tn4fjopj4wvt8mhte3mjw3.streamlit.app/
