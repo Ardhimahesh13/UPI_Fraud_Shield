@@ -53,7 +53,10 @@ upi-fraud-shield/
 
 
 
-##  1. Clone the repository
+## 🚀 Run Locally
+
+```bash
+# 1. Clone the repository
 git clone [https://github.com/Ardhimahesh13/upi-fraud-shield.git](https://github.com/Ardhimahesh13/upi-fraud-shield.git)
 cd upi-fraud-shield
 
@@ -66,11 +69,10 @@ pip install -r requirements.txt
 
 # 4. Launch the Streamlit Live Fraud Monitor
 streamlit run app/streamlit_app.py
+```
 
 ## 🛠️ Tech Stack
 
-**Data & ML: Python, Pandas, NumPy, Scikit-learn, LightGBM**
-
-**Explainability: SHAP (TreeExplainer)**
-
-**Visualization & UI: Matplotlib, Seaborn, Streamlit**
+* **Data & ML:** Python, Pandas, NumPy, Scikit-learn, LightGBM
+* **Explainability:** SHAP (`TreeExplainer`)
+* **Visualization & UI:** Matplotlib, Seaborn, Streamlit
